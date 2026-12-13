@@ -1,0 +1,14 @@
+# 模型文件不进仓库（自备，见 README）
+core/models/
+*.moc3
+# 第三方 JS 库不进仓库（Cubism Core 按官方许可自行下载）
+core/lib/
+# 依赖与构建产物
+node_modules/
+dist/
+*.zip
+# 本地配置/凭据
+config.json
+history.json
+state.json
+.env
