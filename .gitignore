@@ -1,0 +1,20 @@
+# 模型文件不进仓库（自备，见 README）
+**/models/
+*.moc3
+# 第三方 JS 库不进仓库（Cubism Core 按官方许可自行下载）
+**/lib/
+# 签名密钥绝不公开
+*.keystore
+*.jks
+# 构建产物与依赖
+build/
+dist/
+node_modules/
+*.apk
+*.idsig
+*.zip
+# 本地配置/凭据
+config.json
+history.json
+state.json
+.env
